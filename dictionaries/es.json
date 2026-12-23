@@ -51,7 +51,7 @@
         "description": "SaaS de e-commerce multi-tienda estilo Tienda Nube. Garantía de no-oversell bajo concurrencia con operaciones atómicas en MongoDB, 5 microservicios en Go, reservas con expiración y checkout como saga. Storefront en SvelteKit con editor visual e i18n."
       },
       "inglobal": {
-        "description": "Sitio institucional de Grúas InGlobal (alquiler de grúas y montajes industriales). Reescritura de un legacy PHP a Next.js con dashboard CMS para editar agenda, montajes, clientes y contenido sin tocar código."
+        "description": "Sitio y sistema de gestión de Grúas InGlobal (alquiler de grúas y montajes industriales). Reescritura de un legacy PHP a Next.js con PostgreSQL propio: panel para editar montajes, clientes y servicios, agenda de grúas y operarios con vista para TV, y medición de campañas con Meta. En producción en un VPS con Docker y Coolify."
       },
       "tvproacademy": {
         "description": "Sitio + dashboard admin para una academia de entrenamiento individual de fútbol. Next.js 15 y Supabase, con editor de contenido enriquecido y formulario de contacto vía Resend."
@@ -72,7 +72,7 @@
         "description": "App móvil (Expo Router) compañera de Vimet para pacientes y staff: turnos, seguimiento clínico y progreso, reusando el mismo backend de la web vía API con JWT. En desarrollo."
       },
       "inglobal_agenda": {
-        "description": "App móvil de gestión operativa para Grúas InGlobal: agenda, catálogos y CMS del sitio desde el celular, con vinculación de pantallas TV por código QR. En desarrollo."
+        "description": "App móvil para el equipo de Grúas InGlobal, publicada en App Store como app interna. Agenda por mes, semana y día, disponibilidad de grúas y operarios, avisos push de los servicios del día siguiente y vinculación de pantallas TV por código QR. Usa la misma API que el sitio."
       },
       "coming_soon": {
         "name": "Próximo proyecto",

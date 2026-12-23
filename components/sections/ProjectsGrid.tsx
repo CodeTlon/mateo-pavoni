@@ -38,7 +38,7 @@ const projectBases: ProjectBase[] = [
     stack: ['Java 21', 'Spring Boot', 'MySQL', 'Resilience4j', 'Docker'],
     accentColor: '#22c55e',
     bgColor: '#0f172a',
-    url: 'https://clubcore-api.mateopavoni.com.ar/swagger-ui.html',
+    url: 'https://github.com/mateopavoni/clubcore',
   },
   {
     id: 'codesync',
@@ -47,7 +47,7 @@ const projectBases: ProjectBase[] = [
     stack: ['.NET 8', 'Angular 20', 'Firebase', 'Docker', 'Gemini API'],
     accentColor: '#adc6ff',
     bgColor: '#0e1524',
-    url: 'https://codesync.mateopavoni.com.ar',
+    url: 'https://github.com/mateopavoni/codesync',
     screenshot: '/codesync.png',
   },
   {
@@ -70,7 +70,7 @@ const projectBases: ProjectBase[] = [
     groupId: 'nextjs-ts',
     accentColor: '#ffb690',
     bgColor: '#0e1516',
-    url: 'https://codetlon.com',
+    url: 'https://codetlon.com.ar',
     screenshot: '/codetlon.png',
     priority: true,
   },
@@ -89,7 +89,7 @@ const projectBases: ProjectBase[] = [
     id: 'inglobal',
     dictKey: 'inglobal',
     name: 'Grúas InGlobal',
-    stack: ['Next.js 15', 'Supabase', 'CMS', 'Resend'],
+    stack: ['Next.js 16', 'PostgreSQL', 'Better Auth', 'Docker', 'Coolify'],
     groupId: 'nextjs-ts',
     accentColor: '#f5a524',
     bgColor: '#18181b',
@@ -126,7 +126,7 @@ const projectBases: ProjectBase[] = [
     stack: ['React Flow', 'FastAPI', 'SQLAlchemy', 'PostgreSQL', 'WebSockets'],
     accentColor: '#8b5cf6',
     bgColor: '#0f0a1a',
-    url: 'https://chronoflow.mateopavoni.com.ar',
+    url: 'https://github.com/mateopavoni/chronoflow',
     screenshot: '/chronoflow.png',
   },
   {
@@ -136,7 +136,7 @@ const projectBases: ProjectBase[] = [
     stack: ['Go', 'MongoDB', 'Redis', 'SvelteKit', 'Microservicios'],
     accentColor: '#1B03EA',
     bgColor: '#111111',
-    url: 'https://tutienda.mateopavoni.com.ar',
+    url: 'https://github.com/mateopavoni/tutienda',
     screenshot: '/tutienda.png',
   },
   {
@@ -146,7 +146,7 @@ const projectBases: ProjectBase[] = [
     stack: ['Elixir', 'Phoenix LiveView', 'OTP', 'PostgreSQL', 'Docker'],
     accentColor: '#ff5c5c',
     bgColor: '#f5f5f7',
-    url: 'https://chaos-playground.mateopavoni.com.ar/',
+    url: 'https://github.com/mateopavoni/chaos-playground',
     screenshot: '/chaos-playground.png',
   },
   {
@@ -166,14 +166,13 @@ const projectBases: ProjectBase[] = [
     id: 'inglobal-agenda',
     dictKey: 'inglobal_agenda',
     name: 'InGlobal Agenda',
-    stack: ['React Native', 'Expo Router', 'TypeScript', 'Supabase', 'REST API'],
+    stack: ['React Native', 'Expo Router', 'TypeScript', 'NativeWind', 'REST API'],
     groupId: 'react-native',
     accentColor: '#f5a524',
     bgColor: '#241a0a',
     url: '#contacto',
     screenshot: '/inglobal-agenda.png',
     mobile: true,
-    wip: true,
   },
   {
     id: 'coming-soon',
@@ -188,7 +187,7 @@ const projectBases: ProjectBase[] = [
 
 // Proyectos "tapados": siguen definidos arriba pero no se muestran ni se narran.
 // Para destaparlos, sacar su id de este set.
-const HIDDEN_IDS = new Set(['vimet-app', 'inglobal-agenda'])
+const HIDDEN_IDS = new Set(['vimet-app'])
 const visibleBases = projectBases.filter((b) => !HIDDEN_IDS.has(b.id))
 
 const THINKING_MS = 600

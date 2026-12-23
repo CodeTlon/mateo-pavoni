@@ -51,7 +51,7 @@
         "description": "Multi-store e-commerce SaaS in the Tienda Nube/Shopify style. No-oversell guarantee under concurrency via atomic MongoDB operations, 5 Go microservices, expiring reservations, and checkout as a saga. SvelteKit storefront with a visual editor and i18n."
       },
       "inglobal": {
-        "description": "Institutional site for Grúas InGlobal (crane rental and industrial rigging). Rewrite of a legacy PHP site into Next.js with a CMS dashboard to edit schedule, projects, clients and content with no code changes."
+        "description": "Website and operations system for Grúas InGlobal (crane rental and industrial rigging). Rewrite of a legacy PHP site into Next.js with its own PostgreSQL database: a dashboard to edit projects, clients and services, a crane and operator schedule with a TV view, and Meta campaign tracking. Running in production on a VPS with Docker and Coolify."
       },
       "tvproacademy": {
         "description": "Site + admin dashboard for a one-on-one football training academy. Next.js 15 and Supabase, with a rich-text content editor and a Resend-powered contact form."
@@ -72,7 +72,7 @@
         "description": "Expo Router companion app for patients and staff of the Vimet platform: appointments, clinical tracking, and progress, reusing the same web backend via a JWT-authenticated API. In progress."
       },
       "inglobal_agenda": {
-        "description": "Mobile ops app for Grúas InGlobal: scheduling, catalogs, and website CMS from a phone, with a QR-code flow to pair TV screens. In progress."
+        "description": "Mobile app for the Grúas InGlobal team, published on the App Store as an internal app. Monthly, weekly and daily schedule, crane and operator availability, push reminders for the next day's jobs, and TV pairing via QR code. Runs on the same API as the website."
       },
       "coming_soon": {
         "name": "Next project",
