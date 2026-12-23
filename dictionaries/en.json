@@ -102,17 +102,22 @@
       },
       {
         "period": "Apr 2025 — Dec 2025",
-        "role": ".NET Trainee Developer",
+        "role": ".NET Trainee Developer (internship)",
         "place": "Encode S.A. · Córdoba, Argentina",
         "bullets": [
-          "Business logic development in C# and .NET 8, applying scalability and performance best practices in a corporate environment.",
-          "Optimization of relational databases (SQL Server / MySQL) with efficient schemas and complex queries.",
-          "Application of SOLID principles and design patterns in code refactoring.",
-          "Collaboration in agile methodologies with shadowing and code review alongside senior developers."
+          "Professional internship as part of my Software Development degree, shadowing senior developers and joining code reviews in a corporate environment.",
+          "Hands-on practice with C#, .NET 8, Entity Framework and SQL Server, including unit and integration testing.",
+          "Two-factor authentication with QR codes (TOTP) in .NET, and task tracking in Jira."
         ]
       }
     ],
     "education": [
+      {
+        "period": "Starting 2027",
+        "degree": "Bachelor's Degree in Artificial Intelligence",
+        "institution": "Universidad Blas Pascal",
+        "note": "Online program."
+      },
       {
         "period": "2026 — Present",
         "degree": "Information Systems Engineering",
@@ -120,7 +125,7 @@
         "note": null
       },
       {
-        "period": "2024 — 2026 (Est.)",
+        "period": "2024 — 2026",
         "degree": "Higher Technician in Software Development",
         "institution": "Inst. Superior Cura Gabriel Brochero",
         "note": "100% academic merit scholarship — Fundación Encode."
@@ -180,8 +185,8 @@
   },
   "meta": {
     "title": "Mateo Pavoni - Full Stack Developer",
-    "description": "Portfolio of Mateo Pavoni - full stack developer. Specialized in Next.js, TypeScript, and Supabase.",
-    "og_description": "Full stack developer specialized in Next.js, TypeScript, and Supabase."
+    "description": "Portfolio of Mateo Pavoni - full stack developer. Specialized in React, .NET and Java.",
+    "og_description": "Full stack developer specialized in React, .NET and Java."
   },
   "credentials": {
     "heading": "Credentials",
