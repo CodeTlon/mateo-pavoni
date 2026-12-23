@@ -1,6 +1,6 @@
 # Mateo Pavoni
 
-> Full Stack Developer based in Córdoba, Argentina, focused on React, .NET (C#) and Java (Spring Boot), building end-to-end web and mobile products. Portfolio site: single-page, bilingual (Spanish/English).
+> Full Stack Developer based in Córdoba, Argentina, focused on React, .NET (C#) and TypeScript, with personal projects in Java (Spring Boot) and a growing focus on artificial intelligence (agents, automation, LLM-powered products), building end-to-end web and mobile products. Portfolio site: single-page, bilingual (Spanish/English).
 
 Since September 2026 Mateo works as a Junior Full Stack Developer at AR IT Services (on-site in Córdoba, Scrum team, React and .NET). Previously he was a .NET trainee developer at Encode S.A. and shipped production sites and internal tools for small businesses (barbershops, training academies, crane rental, nutrition/health clinics) as well as personal engineering projects exploring distributed systems, workflow engines, and chaos engineering.
 

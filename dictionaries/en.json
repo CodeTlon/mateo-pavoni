@@ -8,9 +8,13 @@
     "credentials": "Credentials"
   },
   "hero": {
-    "bio_pre": "Full Stack Developer specialized in building scalable end-to-end products. Experienced in the ",
-    "bio_highlight": "React, .NET and Java",
-    "bio_post": " ecosystem, with solid knowledge of cloud infrastructure and deployment.",
+    "bio_pre": "Full Stack Developer. I build web products end to end, from code to deployment, with ",
+    "bio_highlight": "React, .NET and TypeScript",
+    "bio_java": ", plus personal projects in ",
+    "bio_java_highlight": "Java",
+    "bio_ai": " with Spring Boot. Right now I'm going deep into ",
+    "bio_ai_highlight": "artificial intelligence",
+    "bio_post": ": agents, automation and LLM-powered products.",
     "cta_projects": "View projects",
     "cta_contact": "Contact me"
   },
@@ -97,7 +101,7 @@
         "bullets": [
           "Marcovich Barbería (Production): Full platform with Next.js/Supabase, automated booking via WhatsApp API & n8n, VPS deployment (Docker/Coolify) with Cloudflare and Google Calendar.",
           "Automation & QA: n8n workflows for B2B prospecting, testing with Playwright and Lighthouse (Performance/SEO).",
-          "Active projects: E-commerce with payment gateway and optimized Marketing Sites."
+          "E-commerce with a payment gateway and optimized marketing sites."
         ]
       },
       {
@@ -185,8 +189,8 @@
   },
   "meta": {
     "title": "Mateo Pavoni - Full Stack Developer",
-    "description": "Portfolio of Mateo Pavoni - full stack developer. Specialized in React, .NET and Java.",
-    "og_description": "Full stack developer specialized in React, .NET and Java."
+    "description": "Portfolio of Mateo Pavoni - full stack developer. React, .NET, TypeScript and Java, with a focus on artificial intelligence.",
+    "og_description": "Full stack developer: React, .NET, TypeScript and Java, with a focus on artificial intelligence."
   },
   "credentials": {
     "heading": "Credentials",

@@ -8,9 +8,13 @@
     "credentials": "Credenciales"
   },
   "hero": {
-    "bio_pre": "Desarrollador Full Stack especializado en construir productos escalables de punta a punta. Experimentado en el ecosistema ",
-    "bio_highlight": "React, .NET y Java",
-    "bio_post": ", con conocimientos sólidos sobre la infraestructura y el despliegue en la nube.",
+    "bio_pre": "Desarrollador Full Stack. Construyo productos web de punta a punta, del código al despliegue, con ",
+    "bio_highlight": "React, .NET y TypeScript",
+    "bio_java": ", y proyectos propios en ",
+    "bio_java_highlight": "Java",
+    "bio_ai": " con Spring Boot. Hoy estoy poniendo el foco en ",
+    "bio_ai_highlight": "inteligencia artificial",
+    "bio_post": ": agentes, automatización y productos con LLMs.",
     "cta_projects": "Ver proyectos",
     "cta_contact": "Contactar"
   },
@@ -97,7 +101,7 @@
         "bullets": [
           "Marcovich Barbería (En producción): Plataforma integral con Next.js/Supabase, turnero automatizado vía WhatsApp API y n8n, despliegue en VPS (Docker/Coolify) con Cloudflare y Google Calendar.",
           "Automatización y QA: Flujos n8n para prospección B2B, testing con Playwright y Lighthouse (Performance/SEO).",
-          "Proyectos activos: E-commerce con pasarela de pagos y Marketing Sites optimizados."
+          "E-commerce con pasarela de pagos y sitios de marketing optimizados."
         ]
       },
       {
@@ -185,8 +189,8 @@
   },
   "meta": {
     "title": "Mateo Pavoni - Full Stack Developer",
-    "description": "Portfolio de Mateo Pavoni - desarrollador full stack. Especializado en React, .NET y Java.",
-    "og_description": "Desarrollador full stack especializado en React, .NET y Java."
+    "description": "Portfolio de Mateo Pavoni - desarrollador full stack. React, .NET, TypeScript y Java, con foco en inteligencia artificial.",
+    "og_description": "Desarrollador full stack: React, .NET, TypeScript y Java, con foco en inteligencia artificial."
   },
   "credentials": {
     "heading": "Credenciales",

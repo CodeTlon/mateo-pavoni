@@ -28,6 +28,10 @@ export default function HeroCard({ dict }: { dict: HeroDict }) {
           >
             {dict.bio_pre}
             <span className="text-on-surface font-medium">{dict.bio_highlight}</span>
+            {dict.bio_java}
+            <span className="text-on-surface font-medium">{dict.bio_java_highlight}</span>
+            {dict.bio_ai}
+            <span className="text-on-surface font-medium">{dict.bio_ai_highlight}</span>
             {dict.bio_post}
           </p>
 

@@ -13,7 +13,7 @@ export default function Experience({ dict }: { dict: ExperienceDict }) {
         {dict.work.map(({ period, role, place, bullets }) => (
           <div key={role} className="flex flex-col md:flex-row gap-2 md:gap-8 group">
             <div
-              className="text-xs text-outline-variant w-44 shrink-0 pt-0.5"
+              className="text-xs text-on-surface-variant w-44 shrink-0 pt-0.5"
               style={{ fontFamily: 'var(--font-space-grotesk)' }}
             >
               {period}
@@ -60,7 +60,7 @@ export default function Experience({ dict }: { dict: ExperienceDict }) {
           {dict.education.map(({ period, degree, institution, note }) => (
             <div key={degree} className="flex flex-col md:flex-row gap-1 md:gap-8">
               <div
-                className="text-xs text-outline-variant w-44 shrink-0"
+                className="text-xs text-on-surface-variant w-44 shrink-0"
                 style={{ fontFamily: 'var(--font-space-grotesk)' }}
               >
                 {period}

@@ -71,7 +71,7 @@ function personSchema(lang: Locale, dict: Dictionary) {
     description: dict.meta.description,
     email: 'mailto:mateopavoni6@gmail.com',
     sameAs: ['https://github.com/mateopavoni', 'https://www.linkedin.com/in/mateopavonidev'],
-    knowsAbout: ['React', '.NET', 'C#', 'Java', 'Spring Boot', 'TypeScript', 'SQL Server'],
+    knowsAbout: ['React', '.NET', 'C#', 'Java', 'Spring Boot', 'TypeScript', 'SQL Server', 'Artificial Intelligence'],
   }
 }
 
