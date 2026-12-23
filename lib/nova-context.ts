@@ -25,7 +25,7 @@ export const STACK =
   'React, TypeScript, .NET Core (C#), Java, Spring Boot, SQL Server, MySQL, PostgreSQL, Tailwind, Angular, React Native, Expo, Node.js, Go, FastAPI, Elixir, Phoenix LiveView, Next.js, Supabase, Firebase, MongoDB, Redis, Docker, Coolify, Dokku, herramientas de IA (Claude, Gemini, Codex, OpenCode, OpenRouter, Grok)'
 
 // Mateo orienta su perfil a estas tecnologias; Nova las pone primero cuando le preguntan por su especialidad.
-export const FOCUS = 'React, .NET (C#) y TypeScript; Java (Spring Boot) en proyectos propios, y cada vez más foco en inteligencia artificial (agentes, automatización, productos con LLMs)'
+export const FOCUS = 'React, .NET (C#) y TypeScript; Java (Spring Boot) en proyectos propios, y cada vez más foco en inteligencia artificial (agentes y subagentes, skills, RAG, IA integrada en productos)'
 
 // Vimet App esta "tapado" (ver HIDDEN_IDS en ProjectsGrid.tsx): Nova no lo menciona.
 const PROJECT_LIST: Array<[string, string]> = [
